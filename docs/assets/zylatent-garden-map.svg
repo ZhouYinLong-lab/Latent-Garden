@@ -20,119 +20,124 @@
 <ellipse cx="474.0" cy="382.0" rx="370" ry="222" fill="none" stroke="#87986a" stroke-opacity=".18" stroke-width="1"/>
 <path d="M 474.0 150 V 614" stroke="#87986a" stroke-opacity=".12"/>
 <path d="M 82 382.0 H 866" stroke="#87986a" stroke-opacity=".12"/>
-<line x1="782.19" y1="370.32" x2="809.29" y2="311.44" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
-<line x1="782.19" y1="370.32" x2="834.12" y2="430.81" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
-<line x1="525.37" y1="522.91" x2="495.05" y2="496.01" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="525.37" y1="522.91" x2="509.20" y2="604.00" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="603.94" y1="474.86" x2="622.96" y2="416.29" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
-<line x1="603.94" y1="474.86" x2="658.17" y2="510.15" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
-<line x1="839.95" y1="535.92" x2="856.00" y2="553.78" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
-<line x1="839.95" y1="535.92" x2="820.09" y2="489.89" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
-<line x1="658.17" y1="510.15" x2="618.07" y2="546.09" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
-<line x1="290.16" y1="466.74" x2="331.08" y2="393.56" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="290.16" y1="466.74" x2="396.66" y2="513.91" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
-<line x1="763.91" y1="536.54" x2="726.22" y2="574.40" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
-<line x1="763.91" y1="536.54" x2="820.09" y2="489.89" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
-<line x1="820.09" y1="489.89" x2="834.12" y2="430.81" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
-<line x1="661.29" y1="601.83" x2="607.58" y2="593.56" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
-<line x1="661.29" y1="601.83" x2="726.22" y2="574.40" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
-<line x1="856.00" y1="553.78" x2="820.09" y2="489.89" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
-<line x1="607.58" y1="593.56" x2="618.07" y2="546.09" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
-<line x1="509.20" y1="604.00" x2="426.88" y2="575.23" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="752.97" y1="451.63" x2="820.09" y2="489.89" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
-<line x1="752.97" y1="451.63" x2="834.12" y2="430.81" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
-<line x1="655.82" y1="330.71" x2="699.38" y2="375.55" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
-<line x1="655.82" y1="330.71" x2="622.96" y2="416.29" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
-<line x1="699.38" y1="375.55" x2="782.19" y2="370.32" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
-<line x1="177.00" y1="396.47" x2="173.51" y2="462.95" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="177.00" y1="396.47" x2="168.09" y2="326.78" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="426.88" y1="575.23" x2="396.66" y2="513.91" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="516.78" y1="296.24" x2="460.71" y2="268.42" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
-<line x1="516.78" y1="296.24" x2="503.49" y2="360.90" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
-<line x1="396.66" y1="513.91" x2="425.75" y2="462.76" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="480.37" y1="425.89" x2="425.75" y2="462.76" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="480.37" y1="425.89" x2="503.49" y2="360.90" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
-<line x1="325.51" y1="330.75" x2="331.08" y2="393.56" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="325.51" y1="330.75" x2="320.98" y2="260.68" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
-<line x1="495.05" y1="496.01" x2="480.37" y2="425.89" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="173.51" y1="462.95" x2="290.16" y2="466.74" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="132.21" y1="237.40" x2="177.29" y2="193.62" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
-<line x1="132.21" y1="237.40" x2="92.00" y2="285.72" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
-<line x1="269.71" y1="218.38" x2="249.28" y2="160.00" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
-<line x1="269.71" y1="218.38" x2="320.98" y2="260.68" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
-<line x1="418.12" y1="296.35" x2="460.71" y2="268.42" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
-<line x1="418.12" y1="296.35" x2="420.24" y2="358.78" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
-<line x1="369.02" y1="195.74" x2="412.73" y2="214.46" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
-<line x1="369.02" y1="195.74" x2="329.21" y2="164.54" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
-<line x1="189.67" y1="284.40" x2="168.09" y2="326.78" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
-<line x1="189.67" y1="284.40" x2="132.21" y2="237.40" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
-<line x1="420.24" y1="358.78" x2="503.49" y2="360.90" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
-<line x1="412.73" y1="214.46" x2="460.71" y2="268.42" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
-<line x1="92.00" y1="285.72" x2="168.09" y2="326.78" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
-<line x1="809.29" y1="311.44" x2="834.12" y2="430.81" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
-<line x1="622.96" y1="416.29" x2="572.12" y2="387.95" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
-<line x1="549.65" y1="229.18" x2="516.78" y2="296.24" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
-<line x1="549.65" y1="229.18" x2="629.58" y2="225.38" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
-<line x1="329.21" y1="164.54" x2="249.28" y2="160.00" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
-<line x1="629.58" y1="225.38" x2="655.82" y2="330.71" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
-<line x1="177.29" y1="193.62" x2="249.28" y2="160.00" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
-<line x1="572.12" y1="387.95" x2="503.49" y2="360.90" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
-<g><title>分岔小径上的三小时</title><circle cx="782.19" cy="370.32" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="782.19" cy="370.32" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
-<g><title>《刀锋》书评——一把刀的锋刃不容易越过</title><circle cx="525.37" cy="522.91" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="525.37" cy="522.91" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
-<g><title>慢下来，你其实没有落下什么</title><circle cx="603.94" cy="474.86" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="603.94" cy="474.86" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
-<g><title>Dog-Map：我给自己做的一张路线地图</title><circle cx="839.95" cy="535.92" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="839.95" cy="535.92" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
-<g><title>谁该得到这 100 分？人工智能中的点数分配问题</title><circle cx="658.17" cy="510.15" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="658.17" cy="510.15" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
-<g><title>七夕，重走一遍上学路</title><circle cx="290.16" cy="466.74" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="290.16" cy="466.74" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
-<g><title>从五子棋作业到搜索实验：用第五章的方法拆开一个 Agent</title><circle cx="763.91" cy="536.54" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="763.91" cy="536.54" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
-<g><title>FastAPI 入门：给寒柳别苑搭一个小型 API</title><circle cx="820.09" cy="489.89" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="820.09" cy="489.89" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
-<g><title>在概率的雾里行走：从贝叶斯更新到 MCMC</title><circle cx="661.29" cy="601.83" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="661.29" cy="601.83" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
-<g><title>Dog-Babble：把 AES 密文伪装成一串哈基米</title><circle cx="834.12" cy="430.81" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="834.12" cy="430.81" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
-<g><title>Dog-LittleTools：九个 Bash 脚本和我不想再敲第二遍的命令</title><circle cx="856.00" cy="553.78" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="856.00" cy="553.78" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
-<g><title>MiniArena 自走棋</title><circle cx="607.58" cy="593.56" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="607.58" cy="593.56" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
-<g><title>nannahelper docs：给完全不会编程的人写一份不会跳步的教程</title><circle cx="618.07" cy="546.09" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="618.07" cy="546.09" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
-<g><title>“绘出七彩”的七天</title><circle cx="509.20" cy="604.00" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="509.20" cy="604.00" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
-<g><title>Dog-Skills：我整理的 48 个 Claude Code 技能库，从写代码到 AI 唱歌全涵盖</title><circle cx="752.97" cy="451.63" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="752.97" cy="451.63" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
-<g><title>消失的半年：代码、项目与一个智科人的大一春季学期</title><circle cx="655.82" cy="330.71" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="655.82" cy="330.71" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
-<g><title>当奇迹遇见奇迹——《挽救计划》书评</title><circle cx="699.38" cy="375.55" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="699.38" cy="375.55" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
-<g><title>海子 《以梦为马》</title><circle cx="177.00" cy="396.47" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="177.00" cy="396.47" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
-<g><title>奔跑在残酷与纯真之间——《小鞋子》影评</title><circle cx="426.88" cy="575.23" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="426.88" cy="575.23" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
-<g><title>Smart Agent: 迷宫寻路实验</title><circle cx="516.78" cy="296.24" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="516.78" cy="296.24" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
-<g><title>片言成蝶</title><circle cx="396.66" cy="513.91" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="396.66" cy="513.91" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
-<g><title>谁拥有这块内存：一次 C++ 资源管理实验</title><circle cx="726.22" cy="574.40" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="726.22" cy="574.40" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
-<g><title>如何在网络时代退化成一棵树</title><circle cx="480.37" cy="425.89" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="480.37" cy="425.89" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
-<g><title>游记 济南</title><circle cx="325.51" cy="330.75" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="325.51" cy="330.75" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
-<g><title>一只脚与王子的性命孰重？——《七王国的骑士》影评</title><circle cx="495.05" cy="496.01" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="495.05" cy="496.01" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
-<g><title>兰波：地狱之夜</title><circle cx="173.51" cy="462.95" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="173.51" cy="462.95" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
-<g><title>兰波：第一次夜晚</title><circle cx="132.21" cy="237.40" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="132.21" cy="237.40" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
-<g><title>兰波：被囚禁者</title><circle cx="269.71" cy="218.38" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="269.71" cy="218.38" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
-<g><title>夜空为你闪烁</title><circle cx="418.12" cy="296.35" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="418.12" cy="296.35" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
-<g><title>兰波：致一位理性的人</title><circle cx="369.02" cy="195.74" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="369.02" cy="195.74" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
-<g><title>兰波：母狼</title><circle cx="189.67" cy="284.40" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="189.67" cy="284.40" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
-<g><title>大庚剑阵</title><circle cx="460.71" cy="268.42" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="460.71" cy="268.42" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
-<g><title>兰波：告别</title><circle cx="420.24" cy="358.78" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="420.24" cy="358.78" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
-<g><title>兰波：七岁智者</title><circle cx="412.73" cy="214.46" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="412.73" cy="214.46" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
-<g><title>兰波：我的饥饿</title><circle cx="320.98" cy="260.68" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="320.98" cy="260.68" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
-<g><title>兰波：奥菲利娅</title><circle cx="92.00" cy="285.72" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="92.00" cy="285.72" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
-<g><title>烟火文沃,康城新章</title><circle cx="331.08" cy="393.56" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="331.08" cy="393.56" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
-<g><title>兰波：黎明</title><circle cx="809.29" cy="311.44" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="809.29" cy="311.44" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
-<g><title>“接下来我们将要面对面”——《攻壳机动队》影评</title><circle cx="622.96" cy="416.29" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="622.96" cy="416.29" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
-<g><title>兰波：邪恶</title><circle cx="503.49" cy="360.90" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="503.49" cy="360.90" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
-<g><title>兰波：醉舟</title><circle cx="549.65" cy="229.18" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="549.65" cy="229.18" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
-<g><title>兰波：巴黎狂欢节</title><circle cx="329.21" cy="164.54" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="329.21" cy="164.54" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
-<g><title>兰波：永恒</title><circle cx="629.58" cy="225.38" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="629.58" cy="225.38" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
-<g><title>兰波：山谷睡者</title><circle cx="168.09" cy="326.78" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="168.09" cy="326.78" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
-<g><title>兰波：感觉</title><circle cx="177.29" cy="193.62" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="177.29" cy="193.62" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
-<g><title>兰波：我的流浪</title><circle cx="249.28" cy="160.00" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="249.28" cy="160.00" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
-<g><title>为什么黄金时代总在过去？</title><circle cx="572.12" cy="387.95" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="572.12" cy="387.95" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
-<g><title>今年雪照哪年影</title><circle cx="425.75" cy="462.76" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="425.75" cy="462.76" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
+<line x1="388.57" y1="519.34" x2="436.39" y2="488.57" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
+<line x1="388.57" y1="519.34" x2="322.73" y2="527.53" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
+<line x1="423.06" y1="578.90" x2="366.63" y2="603.34" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
+<line x1="423.06" y1="578.90" x2="388.57" y2="519.34" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
+<line x1="702.75" y1="318.50" x2="658.51" y2="270.77" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="702.75" y1="318.50" x2="761.54" y2="365.29" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
+<line x1="541.85" y1="540.88" x2="494.78" y2="518.47" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="541.85" y1="540.88" x2="520.05" y2="604.00" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="642.54" y1="457.76" x2="667.11" y2="499.48" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="642.54" y1="457.76" x2="606.35" y2="424.25" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="667.11" y1="499.48" x2="656.93" y2="534.70" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="742.39" y1="438.21" x2="794.06" y2="430.02" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
+<line x1="742.39" y1="438.21" x2="779.80" y2="502.06" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="322.73" y1="527.53" x2="366.63" y2="603.34" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
+<line x1="656.93" y1="534.70" x2="623.08" y2="570.91" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="794.06" y1="430.02" x2="761.54" y2="365.29" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
+<line x1="856.00" y1="483.42" x2="779.80" y2="502.06" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="856.00" y1="483.42" x2="794.06" y2="430.02" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
+<line x1="779.80" y1="502.06" x2="719.34" y2="533.32" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="779.80" y1="502.06" x2="794.06" y2="430.02" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="494.78" y1="518.47" x2="436.39" y2="488.57" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
+<line x1="623.08" y1="570.91" x2="667.11" y2="499.48" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="614.36" y1="352.32" x2="606.35" y2="424.25" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
+<line x1="614.36" y1="352.32" x2="541.03" y2="336.81" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="489.48" y1="313.40" x2="541.03" y2="336.81" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
+<line x1="489.48" y1="313.40" x2="493.24" y2="370.24" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
+<line x1="414.46" y1="405.31" x2="367.65" y2="435.08" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
+<line x1="414.46" y1="405.31" x2="436.39" y2="488.57" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
+<line x1="541.03" y1="336.81" x2="493.24" y2="370.24" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
+<line x1="366.63" y1="603.34" x2="388.57" y2="519.34" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
+<line x1="367.65" y1="435.08" x2="327.94" y2="368.24" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="177.22" y1="352.35" x2="237.92" y2="338.36" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="177.22" y1="352.35" x2="139.90" y2="406.15" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="719.34" y1="533.32" x2="667.11" y2="499.48" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="719.34" y1="533.32" x2="656.93" y2="534.70" stroke="#86a8a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="139.90" y1="406.15" x2="179.48" y2="443.67" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="682.15" y1="391.00" x2="702.75" y2="318.50" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
+<line x1="682.15" y1="391.00" x2="742.39" y2="438.21" stroke="#d5a36c" stroke-opacity=".24" stroke-width="1"/>
+<line x1="520.05" y1="604.00" x2="494.78" y2="518.47" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="141.79" y1="193.32" x2="166.93" y2="166.27" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="141.79" y1="193.32" x2="99.21" y2="252.29" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="230.28" y1="231.76" x2="252.72" y2="176.13" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="230.28" y1="231.76" x2="166.31" y2="273.89" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="92.00" y1="351.31" x2="139.90" y2="406.15" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="92.00" y1="351.31" x2="177.22" y2="352.35" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="322.32" y1="239.09" x2="347.21" y2="282.92" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="322.32" y1="239.09" x2="388.95" y2="196.11" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="252.72" y1="176.13" x2="305.10" y2="160.00" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="237.92" y1="338.36" x2="265.56" y2="300.10" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="415.93" y1="257.98" x2="388.95" y2="196.11" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
+<line x1="415.93" y1="257.98" x2="347.21" y2="282.92" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
+<line x1="265.56" y1="300.10" x2="230.28" y2="231.76" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="166.93" y1="166.27" x2="252.72" y2="176.13" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="179.48" y1="443.67" x2="177.22" y2="352.35" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="658.51" y1="270.77" x2="614.36" y2="352.32" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="509.58" y1="426.82" x2="493.24" y2="370.24" stroke="#879078" stroke-opacity=".12" stroke-width="1"/>
+<line x1="509.58" y1="426.82" x2="494.78" y2="518.47" stroke="#a8bd72" stroke-opacity=".24" stroke-width="1"/>
+<line x1="327.94" y1="368.24" x2="347.21" y2="282.92" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
+<line x1="166.31" y1="273.89" x2="99.21" y2="252.29" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<line x1="488.87" y1="211.55" x2="415.93" y2="257.98" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
+<line x1="488.87" y1="211.55" x2="388.95" y2="196.11" stroke="#b7a5c8" stroke-opacity=".24" stroke-width="1"/>
+<line x1="305.10" y1="160.00" x2="322.32" y2="239.09" stroke="#d5a5a1" stroke-opacity=".24" stroke-width="1"/>
+<g><title>记录平常一天</title><circle cx="388.57" cy="519.34" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="388.57" cy="519.34" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
+<g><title>一种药物分子是怎么找到的？</title><circle cx="423.06" cy="578.90" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="423.06" cy="578.90" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
+<g><title>分岔小径上的三小时</title><circle cx="702.75" cy="318.50" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="702.75" cy="318.50" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
+<g><title>《刀锋》书评——一把刀的锋刃不容易越过</title><circle cx="541.85" cy="540.88" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="541.85" cy="540.88" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
+<g><title>慢下来，你其实没有落下什么</title><circle cx="642.54" cy="457.76" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="642.54" cy="457.76" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
+<g><title>Dog-Map：我给自己做的一张路线地图</title><circle cx="667.11" cy="499.48" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="667.11" cy="499.48" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
+<g><title>谁该得到这 100 分？人工智能中的点数分配问题</title><circle cx="742.39" cy="438.21" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="742.39" cy="438.21" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
+<g><title>七夕，重走一遍上学路</title><circle cx="322.73" cy="527.53" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="322.73" cy="527.53" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
+<g><title>从五子棋作业到搜索实验：用第五章的方法拆开一个 Agent</title><circle cx="656.93" cy="534.70" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="656.93" cy="534.70" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
+<g><title>FastAPI 入门：给寒柳别苑搭一个小型 API</title><circle cx="794.06" cy="430.02" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="794.06" cy="430.02" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
+<g><title>在概率的雾里行走：从贝叶斯更新到 MCMC</title><circle cx="856.00" cy="483.42" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="856.00" cy="483.42" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
+<g><title>Dog-Babble：把 AES 密文伪装成一串哈基米</title><circle cx="761.54" cy="365.29" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="761.54" cy="365.29" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
+<g><title>Dog-LittleTools：九个 Bash 脚本和我不想再敲第二遍的命令</title><circle cx="779.80" cy="502.06" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="779.80" cy="502.06" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
+<g><title>MiniArena 自走棋</title><circle cx="494.78" cy="518.47" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="494.78" cy="518.47" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
+<g><title>nannahelper docs：给完全不会编程的人写一份不会跳步的教程</title><circle cx="623.08" cy="570.91" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="623.08" cy="570.91" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
+<g><title>“绘出七彩”的七天</title><circle cx="436.39" cy="488.57" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="436.39" cy="488.57" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
+<g><title>Dog-Skills：我整理的 48 个 Claude Code 技能库，从写代码到 AI 唱歌全涵盖</title><circle cx="614.36" cy="352.32" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="614.36" cy="352.32" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
+<g><title>消失的半年：代码、项目与一个智科人的大一春季学期</title><circle cx="489.48" cy="313.40" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="489.48" cy="313.40" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
+<g><title>那些盛放在我生命里的花——无尽夏</title><circle cx="414.46" cy="405.31" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="414.46" cy="405.31" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
+<g><title>当奇迹遇见奇迹——《挽救计划》书评</title><circle cx="541.03" cy="336.81" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="541.03" cy="336.81" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
+<g><title>海子 《以梦为马》</title><circle cx="366.63" cy="603.34" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="366.63" cy="603.34" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
+<g><title>奔跑在残酷与纯真之间——《小鞋子》影评</title><circle cx="367.65" cy="435.08" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="367.65" cy="435.08" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
+<g><title>Smart Agent: 迷宫寻路实验</title><circle cx="177.22" cy="352.35" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="177.22" cy="352.35" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
+<g><title>片言成蝶</title><circle cx="493.24" cy="370.24" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="493.24" cy="370.24" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
+<g><title>谁拥有这块内存：一次 C++ 资源管理实验</title><circle cx="719.34" cy="533.32" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="719.34" cy="533.32" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
+<g><title>如何在网络时代退化成一棵树</title><circle cx="606.35" cy="424.25" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="606.35" cy="424.25" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
+<g><title>游记 济南</title><circle cx="139.90" cy="406.15" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="139.90" cy="406.15" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
+<g><title>一只脚与王子的性命孰重？——《七王国的骑士》影评</title><circle cx="682.15" cy="391.00" r="7" fill="#d5a36c" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="682.15" cy="391.00" r="12" fill="none" stroke="#d5a36c" stroke-opacity=".18"/></g>
+<g><title>兰波：地狱之夜</title><circle cx="520.05" cy="604.00" r="7" fill="#86a8a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="520.05" cy="604.00" r="12" fill="none" stroke="#86a8a1" stroke-opacity=".18"/></g>
+<g><title>兰波：第一次夜晚</title><circle cx="141.79" cy="193.32" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="141.79" cy="193.32" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
+<g><title>兰波：被囚禁者</title><circle cx="230.28" cy="231.76" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="230.28" cy="231.76" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
+<g><title>夜空为你闪烁</title><circle cx="92.00" cy="351.31" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="92.00" cy="351.31" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
+<g><title>兰波：致一位理性的人</title><circle cx="322.32" cy="239.09" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="322.32" cy="239.09" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
+<g><title>兰波：母狼</title><circle cx="252.72" cy="176.13" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="252.72" cy="176.13" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
+<g><title>大庚剑阵</title><circle cx="237.92" cy="338.36" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="237.92" cy="338.36" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
+<g><title>兰波：告别</title><circle cx="415.93" cy="257.98" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="415.93" cy="257.98" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
+<g><title>兰波：七岁智者</title><circle cx="265.56" cy="300.10" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="265.56" cy="300.10" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
+<g><title>兰波：我的饥饿</title><circle cx="388.95" cy="196.11" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="388.95" cy="196.11" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
+<g><title>兰波：奥菲利娅</title><circle cx="166.93" cy="166.27" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="166.93" cy="166.27" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
+<g><title>烟火文沃,康城新章</title><circle cx="179.48" cy="443.67" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="179.48" cy="443.67" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
+<g><title>兰波：黎明</title><circle cx="658.51" cy="270.77" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="658.51" cy="270.77" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
+<g><title>“接下来我们将要面对面”——《攻壳机动队》影评</title><circle cx="509.58" cy="426.82" r="7" fill="#a8bd72" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="509.58" cy="426.82" r="12" fill="none" stroke="#a8bd72" stroke-opacity=".18"/></g>
+<g><title>兰波：邪恶</title><circle cx="327.94" cy="368.24" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="327.94" cy="368.24" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
+<g><title>兰波：醉舟</title><circle cx="347.21" cy="282.92" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="347.21" cy="282.92" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
+<g><title>兰波：巴黎狂欢节</title><circle cx="166.31" cy="273.89" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="166.31" cy="273.89" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
+<g><title>兰波：永恒</title><circle cx="488.87" cy="211.55" r="7" fill="#b7a5c8" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="488.87" cy="211.55" r="12" fill="none" stroke="#b7a5c8" stroke-opacity=".18"/></g>
+<g><title>兰波：山谷睡者</title><circle cx="305.10" cy="160.00" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="305.10" cy="160.00" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
+<g><title>兰波：感觉</title><circle cx="99.21" cy="252.29" r="7" fill="#d5a5a1" fill-opacity=".92" stroke="#f7f3e2" stroke-width="2"/><circle cx="99.21" cy="252.29" r="12" fill="none" stroke="#d5a5a1" stroke-opacity=".18"/></g>
 </g>
 <text x="930" y="168" fill="#586347" font-family="Georgia, serif" font-size="22" font-weight="700">分类与标签</text>
 <text x="930" y="194" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="12">博客内容索引</text>
-<circle cx="936" cy="233" r="7" fill="#a8bd72"/><text x="956" y="238" fill="#4c5141" font-family="Segoe UI, sans-serif" font-size="14">读作品</text><text x="956" y="257" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="11">23 篇内容</text>
+<circle cx="936" cy="233" r="7" fill="#a8bd72"/><text x="956" y="238" fill="#4c5141" font-family="Segoe UI, sans-serif" font-size="14">读作品</text><text x="956" y="257" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="11">22 篇内容</text>
 <circle cx="936" cy="285" r="7" fill="#d5a36c"/><text x="956" y="290" fill="#4c5141" font-family="Segoe UI, sans-serif" font-size="14">做东西</text><text x="956" y="309" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="11">9 篇内容</text>
-<circle cx="936" cy="337" r="7" fill="#86a8a1"/><text x="956" y="342" fill="#4c5141" font-family="Segoe UI, sans-serif" font-size="14">过日子</text><text x="956" y="361" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="11">7 篇内容</text>
-<circle cx="936" cy="389" r="7" fill="#b7a5c8"/><text x="956" y="394" fill="#4c5141" font-family="Segoe UI, sans-serif" font-size="14">解问题</text><text x="956" y="413" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="11">6 篇内容</text>
-<circle cx="936" cy="441" r="7" fill="#d5a5a1"/><text x="956" y="446" fill="#4c5141" font-family="Segoe UI, sans-serif" font-size="14">看人间</text><text x="956" y="465" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="11">3 篇内容</text>
+<circle cx="936" cy="337" r="7" fill="#86a8a1"/><text x="956" y="342" fill="#4c5141" font-family="Segoe UI, sans-serif" font-size="14">过日子</text><text x="956" y="361" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="11">8 篇内容</text>
+<circle cx="936" cy="389" r="7" fill="#b7a5c8"/><text x="956" y="394" fill="#4c5141" font-family="Segoe UI, sans-serif" font-size="14">解问题</text><text x="956" y="413" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="11">7 篇内容</text>
+<circle cx="936" cy="441" r="7" fill="#d5a5a1"/><text x="956" y="446" fill="#4c5141" font-family="Segoe UI, sans-serif" font-size="14">看人间</text><text x="956" y="465" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="11">2 篇内容</text>
 <text x="66" y="666" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="11">position = reduced embedding coordinate · regions = semantic clusters · hover/click in the interactive frontend</text>
-<text x="1110" y="666" text-anchor="end" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="11">snapshot: 2026-11-23</text>
+<text x="1110" y="666" text-anchor="end" fill="#7c8271" font-family="Segoe UI, sans-serif" font-size="11">snapshot: 2026-11-30</text>
 </svg>

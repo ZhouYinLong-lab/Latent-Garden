@@ -1,10 +1,33 @@
 {
   "version": "0.2",
-  "generated_at": "2026-11-23T14:00:46.188474+00:00",
+  "generated_at": "2026-11-30T11:41:48.897269+00:00",
   "dimensions": 512,
   "reducer": "umap",
   "clusterer": "kmeans",
   "nodes": [
+    {
+      "id": "how-drug-molecules-are-found",
+      "title": "一种药物分子是怎么找到的？",
+      "description": "从齐多夫定和奈非那韦的真实研发过程出发，拆开筛选、机制验证、结构设计和人工智能药物发现。",
+      "tags": [
+        "药物发现",
+        "分子机制",
+        "人工智能"
+      ],
+      "date": "2026-11-25",
+      "url": "https://zylatent.com/blog/how-drug-molecules-are-found",
+      "content_type": "article",
+      "x": -0.1226813338527003,
+      "y": -0.8159947773332442,
+      "x3": 0.43671544203647594,
+      "y3": -0.13599779135492296,
+      "z3": -0.7745332040724218,
+      "cluster_id": 0,
+      "content_hash": "9b51c1fa262ac09814fd57c97cd2dc2db2ea9d9e199c0797a3cf9f3714cac627",
+      "categories": [
+        "解问题"
+      ]
+    },
     {
       "id": "dog-map",
       "title": "Dog-Map：我给自己做的一张路线地图",
@@ -20,12 +43,12 @@
       "date": "2026-09-07",
       "url": "https://zylatent.com/blog/dog-map",
       "content_type": "article",
-      "x": 0.8813560288646899,
-      "y": -0.6378534890513199,
-      "x3": -0.4522529818101855,
-      "y3": -0.015318213271307224,
-      "z3": -0.5822164159437518,
-      "cluster_id": 1,
+      "x": 0.46507288066229135,
+      "y": -0.48685612655978755,
+      "x3": -0.7358328355646485,
+      "y3": -0.7756148407972114,
+      "z3": -0.5653997950223596,
+      "cluster_id": 2,
       "content_hash": "d04e18cd5aa7f4d09a67a40be5e9f3f5bdedefaac79111dbaafb2733a4a527bb",
       "categories": [
         "做东西"
@@ -46,11 +69,11 @@
       "date": "2026-08-25",
       "url": "https://zylatent.com/blog/point-allocation-credit-assignment",
       "content_type": "article",
-      "x": 0.4435595899500059,
-      "y": -0.5310765568538542,
-      "x3": 0.03142445384214165,
-      "y3": 0.20411854973578725,
-      "z3": -0.5692595717274264,
+      "x": 0.6463837957507236,
+      "y": -0.23295329907713203,
+      "x3": -0.7752785418179348,
+      "y3": -0.37911236259183745,
+      "z3": -0.4134547642869997,
       "cluster_id": 1,
       "content_hash": "25744ca99ad5dcf0c544d601d364326779b48254f914e7bb832ac4e59a7cc514",
       "categories": [
@@ -72,12 +95,12 @@
       "date": "2026-07-31",
       "url": "https://zylatent.com/blog/gomoku-search",
       "content_type": "article",
-      "x": 0.6982075150393862,
-      "y": -0.6404178166121633,
-      "x3": -0.49819003258501093,
-      "y3": 0.3385690171343968,
-      "z3": -0.7491923677383185,
-      "cluster_id": 1,
+      "x": 0.4405626519271638,
+      "y": -0.6328225239878804,
+      "x3": -0.41657426649164286,
+      "y3": -0.5734407376060311,
+      "z3": -0.6529195237594633,
+      "cluster_id": 2,
       "content_hash": "2484b04a27d018efa6c3231ab4448d8da47a62b0cfbcd0b470c3b6b7435478f9",
       "categories": [
         "解问题"
@@ -97,11 +120,11 @@
       "date": "2026-07-29",
       "url": "https://zylatent.com/blog/fastapi-basics",
       "content_type": "article",
-      "x": 0.8335140715233577,
-      "y": -0.4471031019537697,
-      "x3": 0.11424824580692883,
-      "y3": -0.11396223868233235,
-      "z3": -0.7922289163897227,
+      "x": 0.7708165730655635,
+      "y": -0.19902151853334593,
+      "x3": -0.4617316985059786,
+      "y3": -0.8095131152614385,
+      "z3": -0.2648263675385931,
       "cluster_id": 1,
       "content_hash": "a4c17a070c61517bfb786ab76120bc5be364071d076d3bf38eb294eec10fb253",
       "categories": [
@@ -123,11 +146,11 @@
       "date": "2026-07-27",
       "url": "https://zylatent.com/blog/bayesian-mcmc",
       "content_type": "article",
-      "x": 0.45107158703971406,
-      "y": -0.9109975643129633,
-      "x3": 0.13896647542130613,
-      "y3": 0.3336905095135049,
-      "z3": -0.7715098748217941,
+      "x": 0.92,
+      "y": -0.4203156178925402,
+      "x3": -0.2908290978285363,
+      "y3": -0.5279915801767743,
+      "z3": -0.333369955038058,
       "cluster_id": 1,
       "content_hash": "4cae811f616c427b863c10b4a4d3258b64ca4f4fba2cdece157a25273b7d021c",
       "categories": [
@@ -148,11 +171,11 @@
       "date": "2026-07-23",
       "url": "https://zylatent.com/blog/dog-babble",
       "content_type": "article",
-      "x": 0.867295524807736,
-      "y": -0.20225773719220652,
-      "x3": 0.35976527161142247,
-      "y3": -0.23982564376538995,
-      "z3": -0.6781287396062274,
+      "x": 0.6925092228725266,
+      "y": 0.06925072881993255,
+      "x3": -0.14175823822076605,
+      "y3": -0.9080886091611061,
+      "z3": -0.03997407973109934,
       "cluster_id": 1,
       "content_hash": "7d614f7218a22a43431e3624618eca2bc1b63a3b00d0b244a207023425e93f81",
       "categories": [
@@ -173,12 +196,12 @@
       "date": "2026-07-23",
       "url": "https://zylatent.com/blog/dog-littletools",
       "content_type": "article",
-      "x": 0.92,
-      "y": -0.711867881290941,
-      "x3": -0.34132022905826953,
-      "y3": -0.1465964088668621,
-      "z3": -0.8713839525574587,
-      "cluster_id": 1,
+      "x": 0.736472676531352,
+      "y": -0.49753522086913027,
+      "x3": -0.4501017594185585,
+      "y3": -0.92,
+      "z3": -0.5060129007066981,
+      "cluster_id": 2,
       "content_hash": "a7c8cfffbd9b8b3c124c5c9ed863c591da68da1704e5e2c4438189ae3d7c2c1f",
       "categories": [
         "做东西"
@@ -198,12 +221,12 @@
       "date": "2026-07-23",
       "url": "https://zylatent.com/blog/miniarena",
       "content_type": "article",
-      "x": 0.3217124828774144,
-      "y": -0.8767296046390747,
-      "x3": -0.7171714102421978,
-      "y3": 0.5086027204176252,
-      "z3": -0.6395185982099362,
-      "cluster_id": 1,
+      "x": 0.05004564841157533,
+      "y": -0.5655501819770234,
+      "x3": 0.10922945407592077,
+      "y3": -0.5132710370740033,
+      "z3": -0.7047874797345259,
+      "cluster_id": 0,
       "content_hash": "7aac409b2641c81562aa14d51589bba3455ff9de268fc337b39ced6c6c2d9ca4",
       "categories": [
         "做东西"
@@ -223,12 +246,12 @@
       "date": "2026-07-23",
       "url": "https://zylatent.com/blog/nannahelper-docs",
       "content_type": "article",
-      "x": 0.34698381833468306,
-      "y": -0.6800035220943101,
-      "x3": -0.92,
-      "y3": 0.19932991280056955,
-      "z3": -0.477988899073455,
-      "cluster_id": 1,
+      "x": 0.35904364161707203,
+      "y": -0.7828543515130884,
+      "x3": -0.2968986805255007,
+      "y3": -0.42167336034979547,
+      "z3": -0.92,
+      "cluster_id": 2,
       "content_hash": "952a644b850cb42ffce3bdaa14c3d7c40d195301648fe9df235951890c294bb5",
       "categories": [
         "做东西"
@@ -248,11 +271,11 @@
       "date": "2026-07-03",
       "url": "https://zylatent.com/blog/dog-skills-48",
       "content_type": "article",
-      "x": 0.6718735415346943,
-      "y": -0.28855550340665703,
-      "x3": -0.2989762163950038,
-      "y3": -0.38948190437759045,
-      "z3": -0.33257710122549466,
+      "x": 0.33804809403829184,
+      "y": 0.12297956004199684,
+      "x3": -0.12731891652150895,
+      "y3": -0.18312834346212115,
+      "z3": 0.09307637750180742,
       "cluster_id": 1,
       "content_hash": "a30480d2229c80875cb9c527caeb179142928ace2dae8b222b9d2d4e3d0b1ac5",
       "categories": [
@@ -269,12 +292,12 @@
       "date": "2026-06-22",
       "url": "https://zylatent.com/blog/2026%E4%B8%8A%E5%8D%8A%E5%B9%B4-%E9%A1%B9%E7%9B%AE%E5%9B%9E%E9%A1%BE",
       "content_type": "article",
-      "x": 0.43788870815585523,
-      "y": 0.2125515763182132,
-      "x3": 0.02345590119454133,
-      "y3": -0.43181263134263254,
-      "z3": -0.07203991229925844,
-      "cluster_id": 0,
+      "x": 0.037269773335765755,
+      "y": 0.28428889145554714,
+      "x3": 0.3242373051101469,
+      "y3": -0.03556006360032682,
+      "z3": 0.28637856492043434,
+      "cluster_id": 3,
       "content_hash": "d1480681e0b48392ed82bbb97fe617102482c921c61950620b9331d49bb0485d",
       "categories": [
         "做东西"
@@ -293,12 +316,12 @@
       "date": "2026-03-18",
       "url": "https://zylatent.com/blog/smart-agent",
       "content_type": "article",
-      "x": 0.10301872636580411,
-      "y": 0.35539583797291796,
-      "x3": -0.37400366740390334,
-      "y3": -0.6053225327477412,
-      "z3": 0.2865151820403141,
-      "cluster_id": 0,
+      "x": -0.714766753282613,
+      "y": 0.12287909274618991,
+      "x3": -0.3228124586434701,
+      "y3": 0.6140517155008144,
+      "z3": 0.08187395462569003,
+      "cluster_id": 4,
       "content_hash": "c43a521702dafc96cb8cce4668e4dfd67d295ee497df1e0c94f010523afabc42",
       "categories": [
         "解问题"
@@ -316,12 +339,12 @@
       "date": "2026-03-08",
       "url": "https://zylatent.com/blog/cpp-memory-ownership-raii",
       "content_type": "article",
-      "x": 0.6074435196378946,
-      "y": -0.797329565844654,
-      "x3": -0.5711559591678737,
-      "y3": 0.11857309506116176,
-      "z3": -0.92,
-      "cluster_id": 1,
+      "x": 0.5908819541346378,
+      "y": -0.627081307386157,
+      "x3": -0.11205611253983638,
+      "y3": -0.8021010499651878,
+      "z3": -0.6994869386792556,
+      "cluster_id": 2,
       "content_hash": "544d970b23cdf8865f3a691f9d403266f8b1a0c049711ef4c9a5bb8da2a9ec9c",
       "categories": [
         "解问题"
@@ -338,11 +361,11 @@
       "date": "2026-02-17",
       "url": "https://zylatent.com/blog/%E5%A4%9C%E7%A9%BA%E4%B8%BA%E4%BD%A0%E9%97%AA%E7%83%81",
       "content_type": "article",
-      "x": -0.13457765319831727,
-      "y": 0.35494223520092694,
-      "x3": -0.6787163722869298,
-      "y3": -0.477115300182299,
-      "z3": 0.379451187316895,
+      "x": -0.92,
+      "y": 0.12717621680580182,
+      "x3": -0.3681171467302857,
+      "y3": 0.8092573653574148,
+      "z3": 0.01682579649932059,
       "cluster_id": 4,
       "content_hash": "6c94fef51fb7c20cde83f3f97003bc321d7ae130125900264d148ba3a9401694",
       "categories": [
@@ -360,12 +383,12 @@
       "date": "2026-02-12",
       "url": "https://zylatent.com/blog/%E5%A4%A7%E5%BA%9A%E5%89%91%E9%98%B5",
       "content_type": "article",
-      "x": -0.032018849862413434,
-      "y": 0.4706829254449941,
-      "x3": -0.5457806499919129,
-      "y3": -0.92,
-      "z3": 0.3153832252105545,
-      "cluster_id": 0,
+      "x": -0.5685586481995553,
+      "y": 0.18086869604409472,
+      "x3": 0.1759668933153541,
+      "y3": 0.6543133050827782,
+      "z3": 0.1049532661414897,
+      "cluster_id": 4,
       "content_hash": "7631c89adc9f9ccdb1e785642ed8dafd352d3324830e9f9eea57036415a05961",
       "categories": [
         "做东西"
@@ -378,9 +401,8 @@
       "id": 0,
       "label": "语义簇 01",
       "node_ids": [
-        "2026上半年-项目回顾",
-        "smart-agent",
-        "大庚剑阵"
+        "how-drug-molecules-are-found",
+        "miniarena"
       ],
       "color": "#a8bd72"
     },
@@ -388,25 +410,41 @@
       "id": 1,
       "label": "语义簇 02",
       "node_ids": [
-        "dog-map",
         "point-allocation-credit-assignment",
-        "gomoku-search",
         "fastapi-basics",
         "bayesian-mcmc",
         "dog-babble",
-        "dog-littletools",
-        "miniarena",
-        "nannahelper-docs",
-        "dog-skills-48",
-        "cpp-memory-ownership-raii"
+        "dog-skills-48"
       ],
       "color": "#d5a36c"
     },
     {
-      "id": 4,
+      "id": 2,
       "label": "语义簇 03",
       "node_ids": [
-        "夜空为你闪烁"
+        "dog-map",
+        "gomoku-search",
+        "dog-littletools",
+        "nannahelper-docs",
+        "cpp-memory-ownership-raii"
+      ],
+      "color": "#86a8a1"
+    },
+    {
+      "id": 3,
+      "label": "语义簇 04",
+      "node_ids": [
+        "2026上半年-项目回顾"
+      ],
+      "color": "#b7a5c8"
+    },
+    {
+      "id": 4,
+      "label": "语义簇 05",
+      "node_ids": [
+        "smart-agent",
+        "夜空为你闪烁",
+        "大庚剑阵"
       ],
       "color": "#d5a5a1"
     }
@@ -441,6 +479,11 @@
       "source": "cpp-memory-ownership-raii",
       "target": "dog-littletools",
       "similarity": 0.199583
+    },
+    {
+      "source": "cpp-memory-ownership-raii",
+      "target": "how-drug-molecules-are-found",
+      "similarity": 0.126764
     },
     {
       "source": "cpp-memory-ownership-raii",
@@ -488,9 +531,19 @@
       "similarity": 0.219567
     },
     {
+      "source": "how-drug-molecules-are-found",
+      "target": "miniarena",
+      "similarity": 0.148564
+    },
+    {
       "source": "miniarena",
       "target": "nannahelper-docs",
       "similarity": 0.226997
+    },
+    {
+      "source": "smart-agent",
+      "target": "夜空为你闪烁",
+      "similarity": 0.116025
     },
     {
       "source": "smart-agent",
@@ -505,8 +558,8 @@
   ],
   "metadata": {
     "provider": "cjk-ngram",
-    "item_count": 15,
-    "cluster_count": 3,
+    "item_count": 16,
+    "cluster_count": 5,
     "reducer_config": {
       "n_neighbors": 15,
       "min_dist": 0.1,
